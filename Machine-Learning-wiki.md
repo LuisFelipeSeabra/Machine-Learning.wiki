@@ -1,7 +1,10 @@
 Welcome to the Machine-Learning wiki!
 
 # Projeto: Titanic: Machine Learning from Disaster 
-Com o Dataset do Titanic (Retirado do Kaggle), utilizei alguns algoritmos de classificação para criar um modelo preditivo que nos informará quais passageiros sobreviveram ao acidente do Titanic, um dos maiores e mais conhecidos acidentes marítimos da história.
+Com o objetivo de identificar quais passageiros sobreviveram ao acidente do Titanic, um dos maiores e mais conhecidos acidentes marítimos da história, utilizei alguns algoritmos de classificação para criar modelos preditivos. Nestes modelos foram utilizadas:
+Métricas como _accuracy_score _e _confusion_matrix_.
+Métodos de validação como _train_test_split _e _StratifiedKFold_.
+Técnicas de pré-processamento como StandardScaler e OneHotEncoder.
 
 ### Informações importantes:
 **Kaggle**: https://www.kaggle.com/c/titanic
@@ -23,3 +26,14 @@ fare	                Passenger fare
 cabin	                Cabin number	
 embarked	        Port of Embarkation	                             C = Cherbourg, Q = Queenstown, S =Southampton
  
+
+
+# Projeto: Breast Cancer Wisconsin Diagnostic
+
+O dataset(data) referente a este projeto contém dados referente a diversos cânceres e seus respectivos diagnósticos(maligno ou não maligno). 
+Os testes nos modelos gerados foram feitos com a utilização de _StratifiedKFold_.
+ 
+
+### Informações importantes:
+**Kaggle**: https://www.kaggle.com/uciml/breast-cancer-wisconsin-data
+**Algoritmos utilizados**: KNN; SVM; Redes neurais (keras); Random Forest; Árvore; Naive Bayes e Regressão logística
