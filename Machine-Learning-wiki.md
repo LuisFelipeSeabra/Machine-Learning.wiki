@@ -1,8 +1,7 @@
 Welcome to the Machine-Learning wiki!
 
 ### Projeto: Titanic: Machine Learning from Disaster 
-
-         Com o Dataset do Titanic (Retirado do Kaggle), utilizei alguns algoritmos de classificação para criar um modelo preditivo que nos informará quais passageiros sobreviveram ao acidente do Titanic, um dos maiores e mais conhecidos acidentes marítimos da história.
+Com o Dataset do Titanic (Retirado do Kaggle), utilizei alguns algoritmos de classificação para criar um modelo preditivo que nos informará quais passageiros sobreviveram ao acidente do Titanic, um dos maiores e mais conhecidos acidentes marítimos da história.
 
 ### Informações importantes:
 **Kaggle**: https://www.kaggle.com/c/titanic
