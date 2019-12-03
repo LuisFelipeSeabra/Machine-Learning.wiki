@@ -1,6 +1,6 @@
 Welcome to the Machine-Learning wiki!
 
-# Projeto: Titanic: Machine Learning from Disaster 
+# Projeto: Titanic, Machine Learning from Disaster 
 Com o objetivo de identificar quais passageiros sobreviveram ao acidente do Titanic, um dos maiores e mais conhecidos acidentes marítimos da história, utilizei alguns algoritmos de classificação para criar modelos preditivos. Nestes modelos foram utilizadas:
 Métricas como _accuracy_score _e _confusion_matrix_.
 Métodos de validação como _train_test_split _e _StratifiedKFold_.
